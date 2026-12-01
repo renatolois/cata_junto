@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+
+# script gerado por IA para iniciar na apresentação
+
 """
 manage.py - gerenciador do ambiente cata-junto.
 """
